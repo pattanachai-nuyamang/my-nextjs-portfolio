@@ -6,7 +6,7 @@ const Hero = () => {
           Hi, I am <span className="text-blue-600">Pattanachai nuyamang</span>
         </h1>
         <p className="mt-4 text-xl md:text-2xl text-gray-600">
-          A Passionate Front-end Developer / Ux Designer
+          A Passionate Front-end Developer / UI Designer
         </p>
         <div className="mt-8 flex justify-center gap-4">
           <a
