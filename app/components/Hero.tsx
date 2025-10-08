@@ -16,7 +16,7 @@ const Hero = () => {
             View My Work
           </a>
           <a
-            href="/resume.pdf" // ใส่ไฟล์ Resume ของคุณในโฟลเดอร์ public
+            href="https://www.canva.com/design/DAG1MD_irDk/IdHv90C_wSrmJiP9QET-6w/edit?utm_content=DAG1MD_irDk&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton"
             target="_blank"
             rel="noopener noreferrer"
             className="px-8 py-3 bg-gray-200 text-gray-800 font-semibold rounded-lg shadow-md hover:bg-gray-300 transition-transform transform hover:scale-105"

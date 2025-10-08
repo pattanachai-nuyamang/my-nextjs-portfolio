@@ -6,7 +6,7 @@ const projects = [
     title: "“Joyfulwait”",
     description:
       "JoyfulWait provides a queue management for restaurants, allowing customers to reserve their place in line, receive notifications about their queue status, and plan their dining experience ahead of time. Restaurant owners can view, manage, and update reservations with ease.",
-    image: "/Joyfulwait.jpg", // รูปภาพผลงาน
+    image: "/Joyfulwait.jpg",
     liveUrl:
       "https://www.canva.com/design/DAGBFTvrhU4/lIjj5_0Miz0JQpIcM35Wgw/edit?utm_content=DAGBFTvrhU4&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton",
   },
